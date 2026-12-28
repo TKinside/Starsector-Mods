@@ -1,0 +1,34 @@
+# Starsector game installation & runtime files
+/starsector-core/
+/jre/
+/starsector.exe
+/UninstallStarsector.exe
+/vmparams
+/starsector.bat
+/starsector.sh
+/starsector.log*
+/hs_err_pid*.log
+/saves/
+/screenshots/
+
+# Machine-bound agent host configuration
+/.agents/
+
+# Third-party / prerequisite Starsector mods
+/mods/LazyLib/
+/mods/Lunalib/
+/mods/MagicLib/
+/mods/Nexerelin/
+/mods/enabled_mods.json
+
+# Build outputs, IDE & OS metadata
+/build/
+/out/
+/target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
